@@ -1,0 +1,3 @@
+# Language stats on GitHub: count notebooks as Python and include SQL scripts
+*.ipynb linguist-language=Python
+*.sql linguist-detectable=true linguist-language=SQL
